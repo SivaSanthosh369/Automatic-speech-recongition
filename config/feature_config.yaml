@@ -1,0 +1,7 @@
+feature_extraction:
+  sample_rate: 16000
+  frame_length_ms: 25
+  frame_shift_ms: 10
+  n_mels: 80
+  n_fft: 512
+  use_log_mel: true

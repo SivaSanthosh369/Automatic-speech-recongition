@@ -1,0 +1,7 @@
+acoustic_models:
+  - name: am1
+    type: cnn_bilstm
+    hidden_size: 256
+  - name: am2
+    type: conformer
+    hidden_size: 320
